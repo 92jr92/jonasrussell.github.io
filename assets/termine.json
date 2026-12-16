@@ -1,26 +1,5 @@
 [
   {
-    "title": "GDI Vorlesung",
-    "start": "2026-12-15T08:15:00+01:00",
-    "end": "2026-12-15T09:45:00+01:00",
-    "allDay": false,
-    "location": "b1.10, Lucy-Hillebrand-Straße 2, Mainz"
-  },
-  {
-    "title": "Geoinf2 Übung (Gruppe A)",
-    "start": "2026-12-15T14:15:00+01:00",
-    "end": "2026-12-15T16:00:00+01:00",
-    "allDay": false,
-    "location": "d1.07, Lucy-Hillebrand-Straße 2, Mainz"
-  },
-  {
-    "title": "Photo Übung (Gruppe D)",
-    "start": "2026-12-15T16:00:00+01:00",
-    "end": "2026-12-15T17:45:00+01:00",
-    "allDay": false,
-    "location": "d1.07, Lucy-Hillebrand-Straße 2, Mainz"
-  },
-  {
     "title": "Photo Vorlesung",
     "start": "2026-12-16T08:15:00+01:00",
     "end": "2026-12-16T09:45:00+01:00",
@@ -166,5 +145,33 @@
     "end": "2027-01-11T19:30:00+01:00",
     "allDay": false,
     "location": "b1.05/07, Lucy-Hillebrand-Straße 2, Mainz"
+  },
+  {
+    "title": "⚠️ GDI Vorlesung – KEINE PRÄSENZ (Klausurvorbereitung)",
+    "start": "2027-01-12T08:15:00+01:00",
+    "end": "2027-01-12T09:45:00+01:00",
+    "allDay": false,
+    "location": ""
+  },
+  {
+    "title": "Verm5 Übung (Gruppe 2)",
+    "start": "2027-01-12T10:00:00+01:00",
+    "end": "2027-01-12T11:30:00+01:00",
+    "allDay": false,
+    "location": "d1.07, Lucy-Hillebrand-Straße 2, Mainz"
+  },
+  {
+    "title": "Geoinf2 Übung (Gruppe A)",
+    "start": "2027-01-12T14:15:00+01:00",
+    "end": "2027-01-12T16:00:00+01:00",
+    "allDay": false,
+    "location": "d1.07, Lucy-Hillebrand-Straße 2, Mainz"
+  },
+  {
+    "title": "Photo Übung (Gruppe D)",
+    "start": "2027-01-12T16:00:00+01:00",
+    "end": "2027-01-12T17:45:00+01:00",
+    "allDay": false,
+    "location": "d1.07, Lucy-Hillebrand-Straße 2, Mainz"
   }
 ]
